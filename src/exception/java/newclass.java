@@ -10,4 +10,8 @@ public class newclass {
 		System.out.println("b");
 	}
 	
+	public void m3() {
+		System.out.println("c");
+	}
+	
 }
