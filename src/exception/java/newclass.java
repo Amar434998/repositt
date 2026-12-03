@@ -13,5 +13,10 @@ public class newclass {
 	public void m3() {
 		System.out.println("c");
 	}
+	public void m4() {
+		System.out.println("d");
+	}
+	
+	
 	
 }
